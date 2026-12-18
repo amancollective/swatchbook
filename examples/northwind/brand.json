@@ -1,0 +1,37 @@
+{
+  "name": "Northwind Canoe Co.",
+  "tagline": "Made-up paddling gear, here to show what Swatchbook can do.",
+  "intro": "Northwind isn't a real company. Its settings file shows grouped colours, a font you link to instead of include, print values and outside downloads.",
+  "updated": "2026-12-01",
+  "contact": { "name": "the Northwind design team", "email": "brand@example.com" },
+  "theme": { "background": "#F4EFE6", "text": "#16262C", "accent": "#1F4E5F" },
+  "logos": [
+    { "name": "Main logo", "use": "On Birch or white.", "background": "#F4EFE6", "files": [{ "label": "SVG", "path": "logos/northwind-logo.svg" }] },
+    { "name": "Logo on dark", "use": "On Lake or photos with a dark, calm area.", "background": "#1F4E5F", "files": [{ "label": "SVG", "path": "logos/northwind-logo-on-dark.svg" }] },
+    { "name": "Mark", "use": "Stickers, social avatars and small spaces.", "background": "#FFFFFF", "files": [{ "label": "SVG", "path": "logos/northwind-mark.svg" }] }
+  ],
+  "colours": [
+    { "name": "Lake", "hex": "#1F4E5F", "group": "Main", "use": "Logo, headings and buttons.", "cmyk": [86, 45, 34, 37], "pantone": "7700 C" },
+    { "name": "Ember", "hex": "#D9643A", "group": "Main", "use": "Highlights and calls to action. Large text only.", "cmyk": [8, 72, 85, 1] },
+    { "name": "Birch", "hex": "#F4EFE6", "group": "Neutrals", "use": "Backgrounds." },
+    { "name": "Pine", "hex": "#2E5939", "group": "Neutrals", "use": "Secondary text on Birch." },
+    { "name": "Stone", "hex": "#8A8D86", "group": "Neutrals", "use": "Lines and quiet labels." },
+    { "name": "Night", "hex": "#16262C", "group": "Neutrals", "use": "Body text." }
+  ],
+  "type": [
+    { "name": "Fraunces", "role": "Headings", "weights": [600, 700], "sample": "Paddle further, pack lighter.", "fallback": "Georgia, serif", "link": "https://fonts.google.com/specimen/Fraunces", "licence": "SIL Open Font Licence" },
+    { "name": "Verdana", "role": "Text and labels", "weights": [400, 700], "sample": "Every boat is tested on cold water before it ships.", "fallback": "Verdana, Geneva, sans-serif" }
+  ],
+  "voice": {
+    "summary": "Plain-spoken and outdoorsy. We sound like a guide at the put-in, not a catalogue.",
+    "do": ["Talk about the trip, not the product.", "Use short sentences.", "Name real places paddlers know."],
+    "dont": ["Say \"extreme\" or \"epic\".", "Promise what the boat can't do.", "Put Ember text on Birch."]
+  },
+  "rules": [
+    { "title": "Clear space", "text": "Keep the height of the canoe clear on every side of the logo." },
+    { "title": "On photos", "text": "Use the dark logo only over calm water or sky, never over busy trees." }
+  ],
+  "downloads": [
+    { "label": "Photo library", "url": "https://example.com/northwind/photos", "note": "An example of a link to files kept elsewhere." }
+  ]
+}

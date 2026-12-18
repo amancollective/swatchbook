@@ -1,0 +1,33 @@
+{
+  "name": "swatchbook",
+  "version": "1.0.0",
+  "description": "Living brand guidelines your clients can actually find. Turn one settings file into a brand page with colours, logos, type and downloads.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/swatchbook",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/swatchbook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/swatchbook/issues"
+  },
+  "keywords": [
+    "brand-guidelines",
+    "brand-book",
+    "design-system",
+    "static-site",
+    "agency",
+    "github-pages"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "node --test"
+  }
+}

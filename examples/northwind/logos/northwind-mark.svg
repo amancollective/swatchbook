@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Northwind Canoe Co. mark">
+  <circle cx="60" cy="60" r="56" fill="#1F4E5F"/>
+  <path d="M60 22 L84 62 H36 Z" fill="#F4EFE6"/>
+  <path d="M60 22 L72 42 L66 40 L60 48 L54 40 L48 42 Z" fill="#1F4E5F" opacity=".25"/>
+  <path d="M24 72 Q60 92 96 72 Q92 82 80 86 H40 Q28 82 24 72 Z" fill="#D9643A"/>
+  <path d="M30 96 H90" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+</svg>

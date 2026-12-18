@@ -1,0 +1,33 @@
+name: Something's broken
+description: Swatchbook isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Building with GitHub Pages
+        - Building with Netlify
+        - Building on my own computer
+        - The published brand page
+        - My settings file
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Your settings
+      description: Paste the part of brand.json that shows the problem. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Chrome on Windows, Safari on iPhone

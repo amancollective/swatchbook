@@ -1,0 +1,92 @@
+{
+  "name": "Swatchbook",
+  "tagline": "Living brand guidelines your clients can actually find.",
+  "intro": "This page is Swatchbook's own brand guidelines, built by Swatchbook from one settings file. Make your own by copying this project and changing brand.json.",
+  "contact": {
+    "name": "Aman Dudeja",
+    "url": "https://amandudeja.com"
+  },
+  "theme": {
+    "background": "#F7F6F2",
+    "text": "#121212",
+    "accent": "#FF3B30"
+  },
+  "logos": [
+    {
+      "name": "Main logo",
+      "use": "The everyday logo, on light backgrounds.",
+      "background": "#F7F6F2",
+      "files": [
+        { "label": "SVG", "path": "assets/brand/swatchbook-logo.svg" },
+        { "label": "PNG", "path": "assets/brand/swatchbook-logo-transparent.png" }
+      ]
+    },
+    {
+      "name": "Logo on dark",
+      "use": "On Ink or any dark background.",
+      "background": "#121212",
+      "files": [{ "label": "SVG", "path": "assets/brand/swatchbook-logo-on-dark.svg" }]
+    },
+    {
+      "name": "Symbol",
+      "use": "Avatars, favicons and small spaces.",
+      "background": "#F7F6F2",
+      "files": [
+        { "label": "SVG", "path": "assets/brand/swatchbook-symbol.svg" },
+        { "label": "App icon PNG", "path": "assets/brand/swatchbook-app-icon-1024.png" }
+      ]
+    }
+  ],
+  "colours": [
+    { "name": "Signal red", "hex": "#FF3B30", "group": "Brand", "use": "The top swatch. Shapes and small marks only, never text." },
+    { "name": "Ink", "hex": "#121212", "group": "Brand", "use": "Text, buttons and the swatches." },
+    { "name": "Paper", "hex": "#F7F6F2", "group": "Neutrals", "use": "The main background." },
+    { "name": "Body", "hex": "#4A4843", "group": "Neutrals", "use": "Longer text." },
+    { "name": "Line", "hex": "#E4E1D8", "group": "Neutrals", "use": "Borders." }
+  ],
+  "type": [
+    {
+      "name": "Syne",
+      "role": "Logo and headings",
+      "weights": [700],
+      "sample": "One link for every logo, colour and font.",
+      "fallback": "system-ui, sans-serif",
+      "files": ["assets/fonts/syne.woff2"],
+      "link": "https://fonts.google.com/specimen/Syne",
+      "licence": "SIL Open Font Licence"
+    },
+    {
+      "name": "Inter",
+      "role": "Text",
+      "weights": [400, 600],
+      "sample": "Hand over brands that stay on brand.",
+      "fallback": "system-ui, sans-serif",
+      "files": ["assets/fonts/inter.woff2"],
+      "link": "https://fonts.google.com/specimen/Inter",
+      "licence": "SIL Open Font Licence"
+    },
+    {
+      "name": "JetBrains Mono",
+      "role": "Colour codes",
+      "weights": [400],
+      "sample": "#FF3B30  #121212  #F7F6F2",
+      "fallback": "ui-monospace, monospace",
+      "files": ["assets/fonts/jetbrains-mono.woff2"],
+      "link": "https://fonts.google.com/specimen/JetBrains+Mono",
+      "licence": "SIL Open Font Licence"
+    }
+  ],
+  "voice": {
+    "summary": "Confident and helpful, like a design lead handing over a project. Talk about the client's team finding what they need.",
+    "do": ["Say what to use, then why.", "Use the client's words for their own brand.", "Keep it short enough to read on a phone."],
+    "dont": ["Use design jargon without explaining it.", "Make people ask for a file they should be able to download.", "Use Signal red for text."]
+  },
+  "rules": [
+    { "title": "Clear space", "text": "Leave space around the logo at least half the symbol's height on every side." },
+    { "title": "Smallest size", "text": "96 pixels wide for the full logo, 20 pixels for the symbol." },
+    { "title": "Backgrounds", "text": "Use the main logo on light backgrounds and the dark version on dark ones. Don't put it on busy photos." }
+  ],
+  "downloads": [
+    { "label": "Brand board", "path": "docs/brand-board.png", "note": "Everything on one page, as a picture." }
+  ]
+}

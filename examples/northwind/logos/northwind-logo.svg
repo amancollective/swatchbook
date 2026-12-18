@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" role="img" aria-label="Northwind Canoe Co.">
+  <circle cx="60" cy="60" r="56" fill="#1F4E5F"/>
+  <path d="M60 22 L84 62 H36 Z" fill="#F4EFE6"/>
+  <path d="M24 72 Q60 92 96 72 Q92 82 80 86 H40 Q28 82 24 72 Z" fill="#D9643A"/>
+  <path d="M30 96 H90" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <text x="136" y="66" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#1F4E5F">Northwind</text>
+  <text x="138" y="96" font-family="Verdana, Arial, sans-serif" font-size="17" letter-spacing="6" fill="#2E5939">CANOE CO.</text>
+</svg>
